@@ -1,0 +1,20 @@
+/* 1-mashq */
+.container {
+    transform-style: preserve-3d;
+}
+/* 2-mashq */
+.box {
+    clip-path: circle(50%);
+}
+/* 3-mashq */
+.box {
+    mask-image: linear-gradient(black, transparent);
+}
+/* 4-mashq */
+.box {
+    mix-blend-mode: multiply;
+}
+/* 5-mashq */
+.container {
+    isolation: isolate;
+}
